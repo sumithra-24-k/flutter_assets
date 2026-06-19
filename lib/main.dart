@@ -53,7 +53,7 @@ class HomePage extends StatelessWidget {
   }
 }
 
-//EXERCISE 1: SCREEN 1
+//EXERCISE 1: Screen 1 only show one image
 class Screen1 extends StatelessWidget {
   const Screen1({super.key});
 
